@@ -1,4 +1,4 @@
-# Bike Sampa - Encontre sua Rota 🚴‍♀️
+Rotas de Bike SP - Encontre sua Rota 
 
 ![Bike Sampa](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
 ![Linguagem](https://img.shields.io/badge/linguagem-javascript-blue)
@@ -6,7 +6,7 @@
 
 Uma aplicação web simples para ajudar ciclistas a encontrar e filtrar rotas de bicicleta na cidade de São Paulo. O projeto permite buscar rotas por texto e filtrar por nível de dificuldade.
 
-## 📜 Índice
+ Índice
 
 - [Visão Geral](#-visão-geral)
 - [Funcionalidades](#-funcionalidades)
@@ -15,13 +15,13 @@ Uma aplicação web simples para ajudar ciclistas a encontrar e filtrar rotas de
 - [Estrutura do Projeto](#-estrutura-do-projeto)
 - [Autor](#-autor)
 
-## 🖼️ Visão Geral
+Visão Geral
 
 ![imagem](image.png)
 
 A interface principal consiste em uma barra de busca, um filtro de dificuldade e uma lista de cards, onde cada card representa uma rota de bicicleta com suas principais informações.
 
-## ✨ Funcionalidades
+Funcionalidades
 
 - **Busca Dinâmica:** Pesquise rotas por nome ou descrição.
 - **Filtragem por Dificuldade:** Selecione um nível (fácil, intermediário, difícil) para refinar os resultados.
@@ -32,7 +32,7 @@ A interface principal consiste em uma barra de busca, um filtro de dificuldade e
   - Descrição
 - **Link para Detalhes:** Cada rota possui um link externo para mais informações.
 
-## 🚀 Como Executar
+Como Executar
 
 Este é um projeto estático (front-end puro) e não requer um servidor complexo ou instalação de dependências.
 
@@ -48,14 +48,14 @@ Este é um projeto estático (front-end puro) e não requer um servidor complexo
 
 E pronto! A aplicação estará funcionando.
 
-## 🛠️ Tecnologias Utilizadas
+Tecnologias Utilizadas
 
 - **HTML5:** Estrutura semântica da página.
 - **CSS3:** Estilização, layout flexbox e design responsivo.
 - **JavaScript (ES6+):** Manipulação do DOM, lógica de busca, filtragem e consumo de dados locais.
 - **JSON:** Os dados das rotas são armazenados em um arquivo `data.json` e carregados dinamicamente.
 
-## 📁 Estrutura do Projeto
+Estrutura do Projeto
 
 ```
 /
@@ -69,9 +69,10 @@ E pronto! A aplicação estará funcionando.
 ```
 
 
-## 👤 Autor
+Autora
 
 **Juliana**
 
 - Github: @juanaja18
 - LinkedIn: https://www.linkedin.com/in/juliana-anaja-39a0ab329/
+
