@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rotas de Bike SP</title>
+</head>
+<body>
+    <header>
+        <div class="header-title-container">
+            <img src="logo.png" alt="Logo Rotas de Bike SP" class="header-logo">
+            <div class="title-group">
+                <h1>Rotas de Bike SP</h1>
+                <h2>Encontre as melhores rotas de bicicleta na cidade de São Paulo!</h2>
+            </div>
+        </div>
+        <div>
+            <input type="text" placeholder="Pesquisar rotas...">
+            <select id="filtro-dificuldade">
+                <option value="todas">Dificuldade</option>
+                <option value="fácil">Fácil</option>
+                <option value="intermediário">Intermediário</option>
+                <option value="difícil">Difícil</option>
+            </select>
+            <button id="botao-busca" onclick="iniciarBusca()"> Bora pedalar! </button>
+        </div>
+    </header>
+    <main>
+        <section class="card-container">
+            <!-- Os cards das rotas serão inseridos aqui pelo script.js -->
+        </section>
+    </main>
+    <footer class="footer">
+        <p>Desenvolvido por Equipe Rotas de Bike SP</p>
+        <ul class="footer-links">
+            <li><a href="https://www.strava.com/clubs/1843057" target="_blank">Nosso clube no Strava</a></li>
+            <li><a href="mailto:juliana.anaja18@gmail.com%20?subject=Quero conhecer o clube&body=Hello, bike world!">Contato</a></li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

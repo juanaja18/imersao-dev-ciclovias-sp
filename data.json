@@ -1,0 +1,186 @@
+[
+  {
+    "nome": "Circuito Água Branca",
+    "descricao": "Circuito Água Branca — Rua Ministro Godoy, Água Branca, São Paulo. Rota urbana com pista dedicada e sombra de árvores, ideal para treinos leves.",
+    "dificuldade": "fácil",
+    "extensao_km": "7.5 km",
+    "link": "https://pt.wikipedia.org/wiki/Parque_da_%C3%81gua_Branca",
+    "tags": ["zona oeste", "asfalto", "plano", "familiar"]
+  },
+  {
+    "nome": "Trilha Horto Florestal",
+    "descricao": "Trilha Horto Florestal — Av. Santa Inês, Horto Florestal, São Paulo. Trilha técnica e trechos de singletrack dentro do Horto, indicada para mountain bike.",
+    "dificuldade": "difícil",
+    "extensao_km": "12 km",
+    "link": "https://pt.wikipedia.org/wiki/Horto_Florestal_(S%C3%A3o_Paulo)",
+    "tags": ["mata", "singletrack", "técnico", "aventura"]
+  },
+  {
+    "nome": "Ciclofaixa Parque Linear Sul",
+    "descricao": "Ciclofaixa Parque Linear Sul — Av. Professor Abraão de Morais, zona sul, São Paulo. Trecho plano e bem sinalizado, excelente para pedaladas recreativas em família.",
+    "dificuldade": "intermediário",
+    "extensao_km": "5 km",
+    "link": "https://www.prefeitura.sp.gov.br/",
+    "tags": ["zona sul", "asfalto", "plano", "movimento"]
+  },
+  {
+    "nome": "Rota Cultural Centro Histórico",
+    "descricao": "Rota Cultural Centro Histórico — Praça da Sé / Largo São Francisco, centro de São Paulo. Percurso urbano com atrações culturais e pontos turísticos, ideal para turismo de bicicleta.",
+    "dificuldade": "fácil",
+    "extensao_km": "6 km",
+    "link": "https://pt.wikipedia.org/wiki/Centro_de_S%C3%A3o_Paulo",
+    "tags": ["centro", "turismo", "asfalto", "cultural"]
+  },
+  {
+    "nome": "Ciclovia Radial Leste",
+    "descricao": "Ciclovia Radial Leste — Avenida Aricanduva / região leste, São Paulo. Ciclovia contínua com boa iluminação e pontos de parada, adequada para deslocamentos diários.",
+    "dificuldade": "fácil",
+    "extensao_km": "9 km",
+    "link": "https://www.prefeitura.sp.gov.br/",
+    "tags": ["zona leste", "asfalto", "iluminada", "deslocamento"]
+  },
+  {
+    "nome": "Circuito Represa Guarapiranga",
+    "descricao": "Circuito Represa Guarapiranga — Marginal da Represa, Ilha do Bororé / Grajaú, São Paulo. Roteiro com trechos urbanos e margens de represa, recomendado para gravel e road.",
+    "dificuldade": "intermediário",
+    "extensao_km": "22 km",
+    "link": "https://pt.wikipedia.org/wiki/Represa_de_Guarapiranga",
+    "tags": ["sul", "asfalto", "paisagem", "recreativo"]
+  },
+  {
+    "nome": "Passeio Parque Villa-Lobos",
+    "descricao": "Passeio Parque Villa-Lobos — Av. Prof. Fonseca Rodrigues, Alto de Pinheiros, São Paulo. Pista em parque com áreas de convivência, ideal para famílias.",
+    "dificuldade": "fácil",
+    "extensao_km": "4.2 km",
+    "link": "https://pt.wikipedia.org/wiki/Parque_Villa-Lobos",
+    "tags": ["zona oeste", "parque", "curto", "familiar"]
+  },
+  {
+    "nome": "Ciclovia Marginal Pinheiros",
+    "descricao": "Ciclovia Marginal Pinheiros — trecho entre Ponte Estaiada e Parque Villa Lobos. Trajeto que margeia o rio com trechos cicláveis e boa conectividade.",
+    "dificuldade": "intermediário",
+    "extensao_km": "18 km",
+    "link": "https://pt.wikipedia.org/wiki/Rio_Pinhais",
+    "tags": ["marginal", "asfalto", "paisagem", "intermediário"]
+  },
+  {
+    "nome": "Pico do Jaraguá",
+    "descricao": "Pico do Jaraguá — Estr. do Jaraguá, Parque Estadual do Jaraguá, zona norte, São Paulo. Subida exigente até o mirante, popular entre ciclistas de estrada.",
+    "dificuldade": "difícil",
+    "extensao_km": "4 km",
+    "link": "https://pt.wikipedia.org/wiki/Parque_Estadual_do_Jaragu%C3%A1",
+    "tags": ["zona norte", "subida íngreme", "asfalto", "desafio"]
+  },
+  {
+    "nome": "Ciclovia Parque do Carmo",
+    "descricao": "Ciclovia Parque do Carmo — Av. Afonso de Sampaio e Souza, Jardim Avelino, zona leste, São Paulo. Circuito no parque com infraestrutura para descanso e hidratação.",
+    "dificuldade": "fácil",
+    "extensao_km": "3.8 km",
+    "link": "https://pt.wikipedia.org/wiki/Parque_do_Carmo",
+    "tags": ["parque", "curto", "familiar", "asfalto"]
+  },
+  {
+    "nome": "Rota Gastronômica Vila Madalena",
+    "descricao": "Rota Gastronômica Vila Madalena — Rua Aspicuelta / Rua Harmonia, Vila Madalena, São Paulo. Percurso urbano com cafés e bares, ideal para passeio leve.",
+    "dificuldade": "fácil",
+    "extensao_km": "7 km",
+    "link": "https://pt.wikipedia.org/wiki/Vila_Madalena",
+    "tags": ["zona oeste", "turismo", "asfalto", "gastronômico"]
+  },
+  {
+    "nome": "Ciclorota Pôr do Sol (Praça do Pôr do Sol)",
+    "descricao": "Ciclorota Pôr do Sol — Rua Teodoro Sampaio / Praça do Pôr do Sol, Pinheiros, São Paulo. Trecho com vista para o pôr do sol, muito procurado ao fim do dia.",
+    "dificuldade": "fácil",
+    "extensao_km": "11 km",
+    "link": "https://pt.wikipedia.org/wiki/Pinheiros_(distrito_de_S%C3%A3o_Paulo)",
+    "tags": ["panorama", "asfalto", "moderado", "cenário"]
+  },
+  {
+    "nome": "Trilha Mata do Morro (Parque Estadual Cantareira)",
+    "descricao": "Trilha Mata do Morro — Estrada do Horto / Cantareira, São Paulo. Circuito de singletrack em mata nativa, indicado para mountain bikers técnicos.",
+    "dificuldade": "difícil",
+    "extensao_km": "9 km",
+    "link": "https://pt.wikipedia.org/wiki/Parque_Estadual_da_Cantareira",
+    "tags": ["mata", "singletrack", "técnico", "aventura"]
+  },
+  {
+    "nome": "Ciclovia Anel Verde (Trecho Urbano)",
+    "descricao": "Ciclovia Anel Verde — Conexões entre parques como Villa-Lobos e Água Branca, São Paulo. Anel cicloviário que conecta áreas verdes e de lazer.",
+    "dificuldade": "intermediário",
+    "extensao_km": "25 km",
+    "link": "https://www.prefeitura.sp.gov.br/",
+    "tags": ["anel", "conexão", "asfalto", "lazer"]
+  },
+  {
+    "nome": "Rota Universitária (Butantã / USP)",
+    "descricao": "Rota Universitária — Av. Professor Mello Moraes, Butantã, próxima ao campus da USP. Trecho com alto fluxo de estudantes e manutenção regular.",
+    "dificuldade": "fácil",
+    "extensao_km": "6.5 km",
+    "link": "https://www5.usp.br/",
+    "tags": ["estudantes", "asfalto", "fluxo", "urbano"]
+  },
+  {
+    "nome": "Circuito Industrial (Osasco / Zona Oeste)",
+    "descricao": "Circuito Industrial — Ligação entre áreas industriais em Osasco e zona oeste de São Paulo. Rota de deslocamento com vias largas, usada em treinos de velocidade.",
+    "dificuldade": "intermediário",
+    "extensao_km": "13 km",
+    "link": "https://www.osasco.sp.gov.br/",
+    "tags": ["conexão", "asfalto", "logística", "treino"]
+  },
+  {
+    "nome": "Ciclorota Vila Olímpia",
+    "descricao": "Ciclorota Vila Olímpia — Av. dos Bandeirantes / Av. Faria Lima, Vila Olímpia, São Paulo. Trecho moderno com ciclofaixas e boa sinalização.",
+    "dificuldade": "fácil",
+    "extensao_km": "4.7 km",
+    "link": "https://pt.wikipedia.org/wiki/Vila_Ol%C3%ADmpia",
+    "tags": ["zona sul", "comercial", "iluminada", "curto"]
+  },
+  {
+    "nome": "Trilha Reserva Ecológica (Serra da Cantareira)",
+    "descricao": "Trilha Reserva Ecológica — Entradas próximas à Serra da Cantareira; trilha de média dificuldade em área de conservação.",
+    "dificuldade": "intermediário",
+    "extensao_km": "10 km",
+    "link": "https://pt.wikipedia.org/wiki/Serra_da_Cantareira",
+    "tags": ["reserva", "terra", "médio", "fauna-flora"]
+  },
+  {
+    "nome": "Rota Cultural Bairros Antigos",
+    "descricao": "Rota Cultural Bairros Antigos — Sé / Bela Vista / Liberdade, centro-sul de São Paulo. Caminho que passa por bairros históricos com pontos de interesse e pavimentação mista.",
+    "dificuldade": "intermediário",
+    "extensao_km": "9.5 km",
+    "link": "https://pt.wikipedia.org/wiki/Liberdade_(S%C3%A3o_Paulo)",
+    "tags": ["histórico", "turismo", "misto", "intermediário"]
+  },
+  {
+    "nome": "Circuito Parque do Rio Verde",
+    "descricao": "Circuito Parque do Rio Verde — Parque linear e áreas verdes em zona norte/sul de São Paulo, com trechos para famílias.",
+    "dificuldade": "fácil",
+    "extensao_km": "5.6 km",
+    "link": "https://www.prefeitura.sp.gov.br/",
+    "tags": ["parque", "familiar", "asfalto", "curto"]
+  },
+  {
+    "nome": "Ciclorota Clube Náutico (Guarapiranga)",
+    "descricao": "Ciclorota Clube Náutico — Margens da Represa de Guarapiranga, zona sul, São Paulo. Rota agradável junto às margens da represa, bom para pedal com paisagem.",
+    "dificuldade": "intermediário",
+    "extensao_km": "15 km",
+    "link": "https://pt.wikipedia.org/wiki/Represa_de_Guarapiranga",
+    "tags": ["represa", "paisagem", "asfalto", "moderado"]
+  },
+  {
+    "nome": "Trilha Mirante do Alto",
+    "descricao": "Trilha Mirante do Alto — Ponto de vista em área elevada da cidade; curta e técnica, indicada para treino de subida.",
+    "dificuldade": "difícil",
+    "extensao_km": "4.1 km",
+    "link": "https://pt.wikipedia.org/",
+    "tags": ["mirante", "técnico", "subida", "aventura"]
+  },
+  {
+    "nome": "Rota Intermodal Terminal",
+    "descricao": "Rota Intermodal Terminal — Conexões entre bicicletários e terminais como Tietê/Barra Funda, São Paulo. Conexões rápidas para deslocamento com transporte público.",
+    "dificuldade": "fácil",
+    "extensao_km": "3 km",
+    "link": "https://pt.wikipedia.org/wiki/Terminais_de_%C3%B4nibus",
+    "tags": ["transporte", "conexão", "asfalto", "curto"]
+  }
+]
